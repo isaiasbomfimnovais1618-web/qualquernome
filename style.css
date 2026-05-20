@@ -1,0 +1,84 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+ 
+body{
+    background-color: black;
+}
+header{
+    background-color: black;
+    color: aliceblue;
+}
+
+a{
+    color: rgb(0, 136, 255);
+    text-decoration: none;
+}
+nav{
+    background-color: rgb(0, 0, 0);
+    gap: 16px;
+    padding: 8px;
+    border-radius: 8px;
+}
+.nav-inicio{
+    background-color: rgb(26, 26, 177);
+    color:white;
+    padding: 30px;
+    border-radius: 30px;
+    display: inline-block;
+}
+
+footer{
+    background-color: blueviolet;
+    color: white;
+}
+.box-degrade{
+    width: 100%;
+    padding:300px 0;
+    background-image: linear-gradient(45deg,rgb(0, 0, 0),rgb(12, 2, 88),rgb(0, 0, 0),rgb(3, 0, 30),rgb(0, 0, 0),rgb(8, 2, 88),rgb(0, 0, 0),rgb(6, 0, 30));
+    background-size: 500% 100%;
+    animation:degrade-animado 5s  infinite alternate ;
+    color: aliceblue;
+}
+.box-degrade h1 {
+    color: aliceblue;
+    font-weight: lighter;
+}
+div{
+    font: size 30px;
+}
+label{
+    font-size:  30px;
+    margin: 50px;
+  
+   
+}
+.botao{
+     margin: 50px;
+     padding: 0;
+    
+}
+.fotocadastrocliente{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow:0 0 20px 0 rebeccapurple;
+    margin: 200px;
+    padding: 2px;
+}
+.caixadeclique{
+    margin: 7px;
+}
+
+@keyframes degrade-animado {
+    0%{
+        background-position-x:0% ;
+    }
+    100%{
+          background-position-x:100% ;
+    }
+    
+}
